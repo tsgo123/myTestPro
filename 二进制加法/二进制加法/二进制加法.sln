@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "二进制加法", "二进制加法\二进制加法.vcxproj", "{21536640-7304-4C47-BB86-842F3E5B4600}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{21536640-7304-4C47-BB86-842F3E5B4600}.Debug|Win32.ActiveCfg = Debug|Win32
+		{21536640-7304-4C47-BB86-842F3E5B4600}.Debug|Win32.Build.0 = Debug|Win32
+		{21536640-7304-4C47-BB86-842F3E5B4600}.Release|Win32.ActiveCfg = Release|Win32
+		{21536640-7304-4C47-BB86-842F3E5B4600}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,58 @@
+#include<stdio.h>
+#include<stdlib.h>
+int main()
+{
+	int n,m,i,arr[1100]={0},min,num=0,max=0,c,d,sum,min1;
+	scanf("%d",&n);
+	getchar();
+	 for(i=0;i<n;i++)
+	 {
+		 scanf("%d",&arr[i]);
+	 }
+	 for(i=0;i<n;i++)
+	 {
+		 min=arr[i];
+		 for(m=i+1;m<n;m++)
+		 {
+			 c=m;
+			 while(c<n)
+			 {
+				 if(arr[c]>min)
+				 {
+					 min1=min;
+					 min=arr[c];
+					 num++;
+				 }
+				 else 
+				 {
+					 d=1+c;
+					 sum=num;
+					 while(d<n)
+					 {
+						 if(arr[d]>min1)
+						 {
+							 min1=arr[d];
+							 sum++;
+						 }
+						 d++;
+					 }
+					 if(sum>max)
+					 {
+						 max=sum;
+					 }
+					 sum=0;
+				 }
+				 c++;
+			 }
+			 if(num>max)
+			 {
+				 max=num;
+			 }
+		     num=0;
+			 min=arr[i];
+		 }
+	 }
+	 printf("%d",max+1);
+	system("pause");
+	return 0;
+}

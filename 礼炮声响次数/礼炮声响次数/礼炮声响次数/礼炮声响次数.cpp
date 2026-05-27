@@ -1,0 +1,42 @@
+#include<stdio.h>
+#include<stdlib.h>
+int main()
+{
+	int i,n,num1=0,num2=0,num3=0,num4=0,max=0;
+	scanf("%d",&n);
+	for(i=0;;i++)
+	{
+		if(i%5==0&&num2<n)
+			{
+				num2++;
+				if(max==num1)
+				{
+				num1++;
+				}
+			}
+		if(i%6==0&&num3<n)
+			{
+				num3++;
+				if(max==num1)
+				{
+				num1++;
+				}
+			}
+		if(i%7==0&&num4<n)
+			{
+				num4++;
+				if(max==num1)
+				{
+				num1++;
+				}
+			}
+        if(num2==n&&num4==n&&num3==n)
+		{
+			break;
+		}
+		max=num1;
+	}
+	printf("%d",num1);
+	system("pause");
+	return 0;
+}

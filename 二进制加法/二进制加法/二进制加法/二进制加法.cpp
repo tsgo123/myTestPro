@@ -1,0 +1,72 @@
+#include<stdio.h>
+#include<stdlib.h>
+#include<string.h>
+int main()
+{
+	int arr[110]={0},brr[110]={0},len1,len2,i,m;
+	char crr[110]={0},drr[110]={0};
+	scanf("%s",crr);
+	scanf("%s",drr);
+	len1=strlen(crr);
+	len2=strlen(drr);
+	for(i=0,m=len1-1;i<len1;i++,m--)
+	{
+		arr[m]=crr[i]-'0';
+	}
+	for(i=0,m=len2-1;i<len2;i++,m--)
+	{
+		brr[m]=drr[i]-'0';
+	}
+	if(len1>=len2)
+	{
+		for(i=0;i<len1;i++)
+		{
+			arr[i]+=brr[i];
+		}
+		for(i=0;i<len1;i++)
+		{
+			if(arr[i]>=2)
+			{
+				arr[i+1]+=arr[i]/2;
+				arr[i]%=2;
+			}
+		}
+		while(arr[i]>0)
+		{
+				arr[i+1]+=arr[i]/2;
+				arr[i]%=2;
+				i++;
+		}
+		for(m=i-1;m>=0;m--)
+		{
+			printf("%d",arr[m]);
+		}
+	}
+	else
+	{
+		for(i=0;i<len2;i++)
+		{
+			brr[i]+=arr[i];
+		}
+		for(i=0;i<len2;i++)
+		{
+			if(brr[i]>=2)
+			{
+				brr[i+1]+=brr[i]/2;
+				brr[i]%=2;
+			}
+		}
+		while(brr[i]>0)
+		{
+				brr[i+1]+=arr[i]/2;
+				brr[i]%=2;
+				i++;
+		}
+		for(m=i-1;m>=0;m--)
+		{
+			printf("%d",brr[m]);
+		}
+	}
+	system("pause");
+	return 0;
+}
